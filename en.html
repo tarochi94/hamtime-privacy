@@ -64,8 +64,9 @@
       <p>The App does not request App Tracking Transparency (ATT) permission and does not use IDFA. Google Mobile Ads Publisher First-Party ID is disabled, and ad requests are made as non-personalized ads.</p>
       <h3>How we use information</h3>
       <ul><li>To authenticate users and provide accounts.</li><li>To provide posting, comments, follows, notifications, and related features.</li><li>To prevent abuse, review reports, and keep the service safe.</li><li>To serve ads, manage consent, and configure ad frequency.</li><li>To answer support requests and investigate issues.</li></ul>
-      <h3>On-device translation</h3>
-      <p>Translations of post text, comments, and hamster bios are processed on the user’s device using the iOS translation feature. The App does not send the text to our server for translation or store translated results on our server. Language models required for translation may be downloaded or managed by iOS.</p>
+      <h3>Translation of user content</h3>
+      <p>In supported app versions, when a user requests a translation of a post, comment, or hamster bio, our server sends the selected text and target language to Google's Cloud Translation API. We do not send account details, photos, or videos to Google for translation. Our server temporarily keeps translated text in memory for reuse. Earlier app versions use iOS on-device translation, which may require iOS to download language data.</p>
+      <p>Google Translate provides automated translations. Google makes no express or implied guarantees for translations, including accuracy, reliability, merchantability, fitness for a particular use, or noninfringement. <a href="https://cloud.google.com/translate">Cloud Translation</a></p>
       <h3>Service providers and storage</h3>
       <ul>
         <li><strong>Google Firebase Authentication:</strong> Apple and Google sign-in.</li>
@@ -99,6 +100,6 @@
       <h3>Governing law</h3><p>These Terms are governed by Japanese law. The Tokyo District Court has exclusive jurisdiction in the first instance over disputes relating to these Terms.</p>
     </section>
   </main>
-  <footer><p>Last updated: September 10, 2026</p><p>© 2026 Hamtime. All rights reserved.</p></footer>
+  <footer><p>Last updated: December 5, 2026</p><p>© 2026 Hamtime. All rights reserved.</p></footer>
 </body>
 </html>
